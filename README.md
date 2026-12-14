@@ -1,4 +1,3 @@
-# 4I-35-esp32-repo-lesson01
 # ESP32 LED Illumination
 ## 概要
 ESP32を使用してLEDの点滅を制御する。
